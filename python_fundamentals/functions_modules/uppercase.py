@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 def uppercase(str):
-    result = ""
     for char in str:
         code = ord(char)
-        code -= (ord("a") <= code <= ord("z")) * (ord("a") - ord("A"))
-        result += chr(code)
-    print(result)
+        if code >= 97 and code <= 122:
+            print("{:c}".format(code - 32), end="")
+        else:
+            print("{:c}".format(code), end="")
+    print()
