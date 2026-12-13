@@ -5,4 +5,4 @@ def uppercase(str):
         code = ord(char)
         code -= (97 <= code <= 122) * 32
         result += chr(code)
-    print(result)
+    print("{}".format(result))
