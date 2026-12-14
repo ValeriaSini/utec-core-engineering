@@ -27,7 +27,7 @@ class Square:
         """Return the current square area."""
         return self.__size ** 2
 
-        def my_print(self):
+    def my_print(self):
         """Print the square using the # character."""
         if self.__size == 0:
             print()
